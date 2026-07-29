@@ -1,135 +1,70 @@
-# 📅 Automatic Task Scheduler
+# Automatic Task Scheduler
 
-A Python-based **Automatic Task Scheduler** developed during our **Industrial Training Program (2026)** by **Team Novas**.
+A task-management project created by Team Novas during Industrial Training 2026. It includes a Python command-line scheduler and a modern browser-based frontend.
 
-The project is designed to help users organize and manage daily tasks efficiently through task scheduling, reminders, recurring tasks, filtering, and statistics.
+## Features
 
----
+- Create, edit, complete, search, filter, and delete tasks
+- Priority, category, date, and status tracking
+- Due-today and overdue task views
+- Daily, weekly, and monthly recurring tasks
+- In-app reminders and optional desktop browser notifications
+- CSV import/export, backup, restore, archive, and statistics
+- Responsive HTML, CSS, and JavaScript interface with no build step
 
-# 🚀 Features
+## Run the web app
 
-- ➕ Create New Tasks
-- ✏️ Update Existing Tasks
-- ❌ Delete Tasks
-- 🔍 Search Tasks
-- 📂 Filter Tasks
-- 🔁 Recurring Tasks
-- ⏰ Reminder Notifications
-- 📊 Task Statistics
-- 💾 Backup Tasks
-- 📅 View Today's Due Tasks
-- ✅ Mark Tasks as Completed
+The web frontend is the easiest way to use the project.
 
----
+1. Open `Open_TaskFlow_Web_App.bat` on Windows, or open `index.html` in a modern browser.
+2. Create tasks in the dashboard, or use **Import CSV** to load an existing `tasks.csv` file.
+3. Use **Export CSV** to download the latest task list for the Python CLI.
 
-# 🛠️ Technologies Used
+Task data is saved in browser storage. Browsers cannot directly edit a local CSV file, so importing and exporting is used to exchange data with the CLI.
 
-- Python 3
-- CSV File Handling
-- Date & Time Module
-- Git
-- GitHub
+### Reminders
 
----
+Keep the TaskFlow browser tab open. Choose a reminder interval from the sidebar; TaskFlow displays an in-app reminder before the task is due. Select **Enable desktop alerts** to request browser notifications. Desktop notifications typically require `https://` or `http://localhost`, while the in-app reminders work when `index.html` is opened directly.
 
-# 📂 Project Structure
+## Run the Python CLI
 
-```
-Automatic-Task-Scheduler
-│
-├── main.py
-├── task_manager.py
-├── update_task.py
-├── File_Manager.py
-├── validation_methods.py
-├── filter_tasks.py
-├── recurring_task.py
-├── reminder_interval_task.py
-├── reminder_notification.py
-├── record_due_tasks.py
-├── statistics.py
-├── user_input.py
-├── README.md
-└── .gitignore
-```
-
----
-
-# ▶️ How to Run
-
-### 1. Clone the repository
+Requirements: Python 3.10+ on Windows.
 
 ```bash
-git clone https://github.com/bhoomisapke/Automatic-Task-Scheduler.git
-```
-
-### 2. Open the project folder
-
-### 3. Run the application
-
-```bash
+pip install -r requirements.txt
 python main.py
 ```
 
----
+The CLI reads and writes `tasks.csv` in the project folder.
 
-# 📌 Project Status
+## Project structure
 
-### ✅ Backend Development Completed
+```text
+Automatic-Task-Scheduler/
+├── index.html                    # Web application page
+├── styles.css                    # Web application styles
+├── app.js                        # Web application logic and reminders
+├── Open_TaskFlow_Web_App.bat     # Windows web-app launcher
+├── main.py                       # Python CLI entry point
+├── user_input.py                 # CLI task creation and completion
+├── task_manager.py               # CLI delete and restore operations
+├── requirements.txt              # Python dependency list
+└── README_WEB.md                 # Web app details
+```
 
-The current version is a **Python console-based application**.
+## Technology
 
-The **React frontend** is planned for the next phase of development as part of our industrial training.
+- HTML, CSS, and JavaScript
+- Python 3
+- CSV file storage
+- Tkinter is not required for the web app
 
----
+## Team
 
-# 🔮 Future Enhancements
-
-- React Frontend
-- Database Integration (SQLite/MySQL)
-- User Authentication
-- Calendar View
-- Email Notifications
-- Responsive User Interface
-- Dashboard with Analytics
-- Dark Mode
-
----
-
-# 👥 Team
-
-**Project Name:** Automatic Task Scheduler
-
-**Team:** Novas
-
+**Project:** Automatic Task Scheduler  
+**Team:** Novas  
 **Industrial Training:** 2026
 
----
+## License
 
-# 👩‍💻 My Contribution
-
-As a member of **Team Novas**, I contributed significantly to the backend development of this project.
-
-My contributions include:
-
-- Project integration (`main.py`)
-- Task update module
-- Validation methods
-- Task filtering
-- Reminder notifications
-- Statistics module
-- Bug fixing and testing
-- GitHub repository management and documentation
-
----
-
-# 📄 License
-
-This project was developed for educational and learning purposes during Industrial Training.
-
----
-
-## ⭐ Support
-
-If you found this project helpful, consider giving it a ⭐ on GitHub.# Automatic-Task-Scheduler
-A Python-based Automatic Task Scheduler developed during industrial training
+This project is intended for educational use.
